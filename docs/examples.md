@@ -76,6 +76,9 @@ Check out a variety of sample implementations of the SDK in the examples section
 -   **[research_bot](https://github.com/openai/openai-agents-python/tree/main/examples/research_bot):**
     Simple deep research clone that demonstrates complex multi-agent research workflows.
 
+-   **[deep_research_exa](https://github.com/openai/openai-agents-python/tree/main/examples/deep_research_exa):**
+    Deep research agent example that combines Exa search, Python calculation tools, handoffs, and session-aware agent loops.
+
 -   **[tools](https://github.com/openai/openai-agents-python/tree/main/examples/tools):**
     Learn how to implement OAI hosted tools and experimental Codex tooling such as:
 
